@@ -1,0 +1,17 @@
+{
+  "name": "Schedule Notifier",
+  "short_name": "Schedules",
+  "description": "Organize your day and get reminded on time",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1419",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
